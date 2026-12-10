@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141415" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Шоурум">
-<title>Шоурум CRM демо</title>
+<meta name="apple-mobile-web-app-title" content="Expert Motors">
+<title>CRM Expert Motors демо</title>
 <meta name="claude:search" content="Демо CRM для автосалона на русском языке: обзор продаж с графиком по месяцам, воронка сделок с перетаскиванием карточек, склад автомобилей с фильтрами, база клиентов и расписание тест-драйвов. Машины нарисованы в цвете кузова, у каждой есть VIN-плашка. Спокойный графитовый интерфейс со светлой и тёмной темой; на телефоне превращается в приложение с нижними вкладками и карточкой сделки снизу. Похож на Pipedrive или amoCRM для дилера.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -272,7 +272,9 @@ main{padding:20px 16px 48px}
 .app{grid-template-columns:minmax(0,1fr)}
 .side,.dk{display:none!important}
 .mtop{display:flex;position:sticky;top:0;z-index:10;height:calc(56px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 6px 0 16px;align-items:center;gap:10px;background:var(--bg);border-bottom:1px solid var(--line)}
-.mtop b{font-size:17px;font-weight:600;margin-right:auto}
+.mtop .mt{margin-right:auto;line-height:18px}
+.mtop b{display:block;font-size:16px;font-weight:600}
+.mtop small{display:block;font-size:12px;line-height:16px;color:var(--mute)}
 .mtop .iconbtn{width:44px;height:44px}
 .mtop .iconbtn svg{width:20px;height:20px}
 .tabs{display:grid;position:fixed;left:0;right:0;bottom:0;z-index:15;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--side);border-top:1px solid var(--line);padding:0 max(4px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(4px,env(safe-area-inset-left))}
@@ -360,7 +362,7 @@ dialog .acts .btn{flex:1;justify-content:center;height:44px}
 <body>
 <header class="mtop">
   <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/><path d="M3.6 10.5C7 9.6 17 9.6 20.4 10.5M12 14.2V21" stroke-linecap="round"/></svg>
-  <b>Шоурум</b>
+  <div class="mt"><b>Шоурум</b><small>Expert Motors, Актау</small></div>
   <button class="iconbtn" data-find aria-label="Поиск клиента"><svg class="i"><use href="#i-search"/></svg></button>
   <button class="iconbtn" data-lead aria-label="Новый лид"><svg class="i"><use href="#i-plus"/></svg></button>
 </header>
@@ -368,7 +370,7 @@ dialog .acts .btn{flex:1;justify-content:center;height:44px}
   <aside class="side">
     <div class="brand">
       <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/><path d="M3.6 10.5C7 9.6 17 9.6 20.4 10.5M12 14.2V21" stroke-linecap="round"/></svg>
-      <div><b>Шоурум</b><small>Демо-автосалон, Алматы</small></div>
+      <div><b>Шоурум</b><small>Expert Motors, Актау</small></div>
     </div>
     <label class="sbox"><svg class="i"><use href="#i-search"/></svg><input id="q" placeholder="Поиск клиента" autocomplete="off"><kbd>/</kbd></label>
     <div class="navlabel">Работа</div>
